@@ -1,0 +1,81 @@
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="en" class="no-js" xmlns="http://www.w3.org/1999/xhtml" xmlns:og="http://ogp.me/ns#">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="BuildTopia Devs Roblox game development community">
+    <meta name="keywords" content="Roblox, game development, BuildTopia, community, developers">
+    <title>BuildTopia Devs</title>
+    <link rel="stylesheet" href="Assets/theme/templates.css">
+    <link rel="shortcut icon" href="Assets/image/Topia.jpg" type="image/x-icon">
+    <script src="Assets/App/main.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <span class="logo-text"><img src="Assets/image/Topia.jpg" class="logo" alt="logo"> BuildTopia Devs</span>
+        </header>
+        <nav class="navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#hero">Menu</a></li>
+                <li class="nav-item"><a href="#developers">Developer</a></li>
+                <li class="nav-item"><a href="#discord">Community</a></li>
+                <li class="nav-item"><a href="#Game">???</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main class="main-hero" id="hero">
+        <div class="hero-content">
+            <h1>Welcome to BuildTopia Devs</h1>
+            <p>Your go-to community for Roblox game development.</p>
+            <a href="about.html" class="btn">Learn More</a>
+        </div>
+    </main>
+    <section class="Developer-card" id="developers">
+        <h2>Featured Developers</h2>
+        <div class="developer-list">
+            <div class="developer-card">
+                <img src="Assets/image/KerberosDark.jpg" alt="Developer 1">
+                <h3>KerberosDark</h3>
+                <p>Expert in scripting and game mechanics & Design UI/UX.</p>
+            </div>
+            <div class="developer-card">
+                <img src="Assets/image/Pycek.webp" alt="Developer 2">
+                <h3>Русек</h3>
+                <p>Specializes in Models for Roblox games.</p>
+            </div>
+            <div class="developer-card">
+                <img src="Assets/image/xenon.png" alt="Developer 3">
+                <h3>Xenon</h3>
+                <p>Master of building Discord </p>
+            </div>
+        </div>
+    </section>
+    <main class="main-Discord" id="discord">
+        <div class="discord-content">
+            <h2>Join Our Discord Community</h2>
+            <p>Connect with fellow developers, share your projects, and get help.</p>
+            <a href="https://discord.gg/wY33BHCePr" class="btn">Join Now</a>
+        </div>
+    </main>
+    <div class="Time-strtGame" id="Game">
+        <p class="time-text"></p>
+        <script>
+            const startDate = new Date('2025-09-27T00:00:00');
+            const currentDate = new Date();
+            const timeDifference = startDate - currentDate;
+            const daysLeft = Math.ceil(timeDifference / (1000 * 60 * 60 * 24));
+            document.querySelector('.time-text').textContent = `Time until game release: ${daysLeft} days`;
+        </script>
+        <p>
+            <a href="https://www.roblox.com/pl/games/131503197077183/Grow-a-RedStone" class="btn">Play RedStone</a>
+        </p>
+    </div>
+    <footer class="footer">
+        <p>&copy; 2025 BuildTopia Devs. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

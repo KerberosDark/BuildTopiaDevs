@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root {
+    --primary-bg-dark: #101014;;
+    --primary-bg-darkblack: #13131A;
+    --primary-bg-darks: #15151A;
+    --secondary-color: #F2F3FA;
+    --secondary-color-blue: #5EA7FF;
+    --secondary-color-blue-light: #3e86f3;
+    --link-color-gray: #A0A0A0;
+    --color-accent: #5EA7FF;
+    --box-shadow: rgba(0, 0, 0, 0.1);
+    --box-shadow-hover: rgba(0, 0, 0, 0.2);
+    --text-shadow: rgba(0, 0, 0, 0.1);
+    --text-shadow-hover: rgba(0, 0, 0, 0.2);
+    --border-radius: 5px;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--primary-bg-dark);
+    color: var(--secondary-color);
+    margin: 0;
+    padding: 0;
+}
+
+h1 , h2, h3, h4, h5, h6 {
+    font-family: 'Ubuntu', sans-serif;
+    color: var(--secondary-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.header {
+    background-color: var(--primary-bg-darkblack);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px var(--box-shadow);
+    border-bottom: 2px solid var(--secondary-color-blue);
+    border-radius: var(--border-radius);
+}
+
+.logo-text {
+    font-size: 24px;
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+    margin-left: 10px;
+    vertical-align: middle;
+    transition: color 0.3s ease;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+}
+
+.logo-text:hover {
+    color: var(--secondary-color-blue);
+}
+
+img.logo {
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    border-radius: 10px;
+    border: 2px solid var(--secondary-color);
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    background: var(--primary-bg-darks);
+    padding: 10px 0;
+    box-shadow: 0 2px 4px var(--box-shadow);
+    border-radius: var(--border-radius);
+}
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.nav-list li {
+    margin: 0 15px;
+}
+
+.nav-list a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.nav-list a:hover {
+    color: var(--secondary-color-blue);
+}
+
+.main-hero {
+    background: linear-gradient(135deg, var(--primary-bg-darkblack), var(--primary-bg-darks));
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px var(--box-shadow);
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: var(--secondary-color);
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: var(--link-color-gray);
+    margin-bottom: 30px;
+}
+
+.hero-content a {
+    background-color: var(--secondary-color-blue);
+    color: var(--secondary-color);
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-content a:hover {
+    background-color: var(--secondary-color-blue-light);
+    box-shadow: 0 2px 4px var(--box-shadow-hover);
+}
+
+.main-Discord {
+    background-color: var(--primary-bg-darkblack);
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 4px var(--box-shadow);
+    margin-top: 20px;
+}
+
+.discord-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.discord-content h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+}
+
+.discord-content p {
+    font-size: 16px;
+    color: var(--link-color-gray);
+    margin-bottom: 20px;
+}
+
+.discord-content a {
+    background-color: var(--secondary-color-blue);
+    color: var(--secondary-color);
+    padding: 10px 20px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: 500;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.discord-content a:hover {
+    background-color: var(--secondary-color-blue-light);
+    box-shadow: 0 2px 4px var(--box-shadow-hover);
+}
+
+.Developer-card {
+    background: var(--primary-bg-darks);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 8px var(--box-shadow);
+    padding: 30px 20px;
+    margin: 40px auto;
+    max-width: 1000px;
+    text-align: center;
+}
+
+.Developer-card h2 {
+    color: var(--secondary-color-blue);
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.developer-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.developer-card {
+    background: var(--primary-bg-darkblack);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 6px var(--box-shadow);
+    padding: 20px 25px;
+    width: 260px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.developer-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 4px 16px var(--box-shadow-hover);
+}
+
+.developer-card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid var(--secondary-color-blue);
+    margin-bottom: 15px;
+    object-fit: cover;
+    background: #222;
+}
+
+.developer-card h3 {
+    color: var(--secondary-color);
+    font-size: 20px;
+    margin: 10px 0 8px 0;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.developer-card p {
+    color: var(--link-color-gray);
+    font-size: 15px;
+    margin: 0;
+}
+
+.Time-strtGame {
+    background: var(--primary-bg-darkblack);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 8px var(--box-shadow);
+    padding: 30px 20px;
+    margin: 40px auto 0 auto;
+    max-width: 600px;
+    text-align: center;
+}
+
+.time-text {
+    color: var(--secondary-color-blue);
+    font-size: 22px;
+    font-family: 'Ubuntu', sans-serif;
+    margin-bottom: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.Time-strtGame .btn,
+.Time-strtGame a.btn {
+    display: inline-block;
+    background-color: var(--secondary-color-blue);
+    color: var(--secondary-color);
+    padding: 12px 28px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 17px;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 2px 6px var(--box-shadow);
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.Time-strtGame .btn:hover,
+.Time-strtGame a.btn:hover {
+    background-color: var(--secondary-color-blue-light);
+    box-shadow: 0 4px 16px var(--box-shadow-hover);
+    color: var(--secondary-color);
+}
+
+.footer {
+    background: var(--primary-bg-darks);
+    color: var(--link-color-gray);
+    text-align: center;
+    padding: 18px 0 12px 0;
+    margin-top: 40px;
+    font-size: 15px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 1px 4px var(--box-shadow);
+}
